@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PGPASSWORD='mubeen123@' psql -U postgres -h localhost -p 5001 -c \"CREATE DATABASE dialer;\" 2>&1)",
+      "Bash(node src/db/migrate.js)"
+    ]
+  }
+}
